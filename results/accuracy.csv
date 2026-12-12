@@ -1,0 +1,5 @@
+design,data,max_rel_err_vs_fp32_golden,int16_golden_vs_fp32_golden_max,final_state_rel_err_vs_int16_golden,bit_exact_vs_c_model,source
+LazyLR,board/lazylr/data/short (T 64),0.001302,0.002343,0.000491,yes (co-sim RTL and C-sim),csim (+ cosim for bit-exactness)
+LazyLR,board/lazylr/data/long (T 256),0.002948,0.003272,0.0004774,yes (C-sim),csim
+eager INT12,board/eager_int12/data/cosim8,,,,yes (o and final state vs the bit-level hw model; co-sim RTL and C-sim),csim + cosim
+eager BF16,board/eager_bf16/data/cosim8,,,,yes (o and final state vs the bit-level hw model; co-sim RTL and C-sim),csim + cosim

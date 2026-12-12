@@ -1,0 +1,10 @@
+{
+ "cmd": "gen",
+ "dv": 64,
+ "erase": 0,
+ "fmt": "int12",
+ "heads": 16,
+ "tokens": 8,
+ "seed": 0,
+ "trace": ""
+}

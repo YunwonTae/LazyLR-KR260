@@ -1,0 +1,97 @@
+{
+ "top": "lazylr",
+ "ap_ctrl": 0,
+ "gie": 4,
+ "ier": 8,
+ "isr": 12,
+ "args": {
+  "in0": {
+   "offset": 16,
+   "bits": 64
+  },
+  "in1": {
+   "offset": 28,
+   "bits": 64
+  },
+  "in2": {
+   "offset": 40,
+   "bits": 64
+  },
+  "in3": {
+   "offset": 52,
+   "bits": 64
+  },
+  "o0": {
+   "offset": 64,
+   "bits": 64
+  },
+  "o1": {
+   "offset": 76,
+   "bits": 64
+  },
+  "o2": {
+   "offset": 88,
+   "bits": 64
+  },
+  "o3": {
+   "offset": 100,
+   "bits": 64
+  },
+  "s0p": {
+   "offset": 112,
+   "bits": 64
+  },
+  "s1p": {
+   "offset": 124,
+   "bits": 64
+  },
+  "s0w": {
+   "offset": 136,
+   "bits": 64
+  },
+  "s1w": {
+   "offset": 148,
+   "bits": 64
+  },
+  "fq": {
+   "offset": 160,
+   "bits": 64
+  },
+  "fw": {
+   "offset": 172,
+   "bits": 64
+  },
+  "fq3": {
+   "offset": 184,
+   "bits": 64
+  },
+  "xoff": {
+   "offset": 196,
+   "bits": 32
+  },
+  "foff": {
+   "offset": 204,
+   "bits": 32
+  },
+  "psz": {
+   "offset": 212,
+   "bits": 32
+  },
+  "nh": {
+   "offset": 220,
+   "bits": 32
+  },
+  "t0": {
+   "offset": 228,
+   "bits": 32
+  },
+  "n_tok": {
+   "offset": 236,
+   "bits": 32
+  }
+ },
+ "source": "xlazylr_hw.h",
+ "kernel_clk_mhz": 166.664993,
+ "kernel_clk_source": "pl_clk0",
+ "pl_clk0_mhz": 166.664993
+}

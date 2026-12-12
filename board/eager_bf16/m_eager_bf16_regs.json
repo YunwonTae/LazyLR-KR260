@@ -1,0 +1,66 @@
+{
+ "top": "eager_v3",
+ "ap_ctrl": 0,
+ "gie": 4,
+ "ier": 8,
+ "isr": 12,
+ "args": {
+  "x0": {
+   "offset": 16,
+   "bits": 64
+  },
+  "x1": {
+   "offset": 28,
+   "bits": 64
+  },
+  "x2": {
+   "offset": 40,
+   "bits": 64
+  },
+  "x3": {
+   "offset": 52,
+   "bits": 64
+  },
+  "s0": {
+   "offset": 64,
+   "bits": 64
+  },
+  "s1": {
+   "offset": 76,
+   "bits": 64
+  },
+  "s2": {
+   "offset": 88,
+   "bits": 64
+  },
+  "s3": {
+   "offset": 100,
+   "bits": 64
+  },
+  "o0": {
+   "offset": 112,
+   "bits": 64
+  },
+  "o1": {
+   "offset": 124,
+   "bits": 64
+  },
+  "o2": {
+   "offset": 136,
+   "bits": 64
+  },
+  "o3": {
+   "offset": 148,
+   "bits": 64
+  },
+  "n_heads": {
+   "offset": 160,
+   "bits": 32
+  },
+  "n_tok": {
+   "offset": 168,
+   "bits": 32
+  }
+ },
+ "source": "xeager_v3_hw.h"
+}

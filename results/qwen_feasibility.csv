@@ -1,0 +1,5 @@
+design,scope,LUT,LUT_pct_of_device,FF,BRAM,URAM,DSP,commit_group_interval_cycles,est_cycles_per_token_head,eager_int12_cycles_per_token_head,source
+"Qwen3.5 commit engine, 128 MAC/cycle",commit engine alone,243462,207.9,229223,399 BRAM18,46,509,~16.6k,>1155,569.4,csynth
+"Qwen3.5 commit engine, 256 MAC/cycle",commit engine alone,248201,211.9,235145,399 BRAM18,46,605,~15.2k,~1155,569.4,csynth + model
+"Qwen3.5 commit engine, 512 MAC/cycle",commit engine alone,265553,226.7,268550,399 BRAM18,46,869,~7-10k,~700-820,569.4,csynth + model
+"Qwen3.5 commit engine, 512 MAC/cycle",commit engine alone,209017,178.5,175567,164 (Vivado synth report),46,896,,,569.4,vivado-synth

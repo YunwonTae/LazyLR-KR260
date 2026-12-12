@@ -1,0 +1,12 @@
+# build outputs (scripts recreate them)
+build/
+work/
+prj_*/
+.Xil/
+*.log
+*.jou
+*.str
+
+# Python
+__pycache__/
+*.pyc

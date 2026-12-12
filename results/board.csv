@@ -1,0 +1,4 @@
+design,bitstream,data,kernel_clock_MHz,calls_used,cycles_per_token_head,us_per_token_head,speedup_time_vs_eager_int12,speedup_time_vs_eager_bf16,speedup_cycles_vs_eager_int12,speedup_cycles_vs_eager_bf16,cosim_cycles_per_token_head,board_over_cosim,source
+eager BF16,board/eager_bf16/m_eager_bf16.bit,long64 (64 tokens x 16 heads per call),199.998,3 (timer-capture reps),887.2,4.436,0.801,1.000,0.801,1.000,317.9,2.79,board
+eager INT12,board/eager_int12/m_eager_int12.bit,long64 (64 tokens x 16 heads per call),199.998,3 (timer-capture reps),710.2,3.551,1.000,1.249,1.000,1.249,294.3,2.41,board
+LazyLR,board/lazylr/m_v4.bit,long (16 tokens x 16 heads per call),179.998,45 (calls 1-15 of 3 reps),252.3,1.402,2.534,3.165,2.815,3.517,231.5,1.09,board

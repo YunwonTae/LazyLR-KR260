@@ -1,0 +1,4 @@
+variant,window_closes_in_first_tokens,scalar_fifo_depth,call0_cycles,call1_cycles,call2_cycles,call3_cycles,steady_cycles_per_token_head,status,source
+final (shipped),8,16,59356,59253,59253,59253,231.5,"PASS, RTL output bit-exact vs C-sim","cosim (xsim, ideal AXI memory, 4 calls x 16 tokens x 16 heads = board/lazylr/data/short)"
+closes spread over the whole window,16,16,64988,65391,65391,65391,255.4,"PASS, RTL output bit-exact vs C-sim","cosim (xsim, ideal AXI memory, 4 calls x 16 tokens x 16 heads = board/lazylr/data/short)"
+automatic scalar FIFO depth,8,auto (5),70290,70187,70187,70187,274.2,PASS (testbench golden check),"cosim (xsim, ideal AXI memory, 4 calls x 16 tokens x 16 heads = board/lazylr/data/short)"

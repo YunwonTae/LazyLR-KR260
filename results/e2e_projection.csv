@@ -1,0 +1,17 @@
+batch,design,kernel_cycles_per_token_head,kernel_clock_MHz,cycle_source,t_weight_ms,t_state_ms,t_step_ms,state_share,tokens_per_s,speedup_vs_eager_int12,speedup_vs_eager_bf16,source
+1,eager BF16,358.0,199.998,DDR bound (co-sim 317.9),81.267,4.124,85.391,0.048,11.71,0.991,1.000,model
+1,eager INT12,294.3,199.998,co-sim (DDR bound 283.3),81.267,3.390,84.657,0.040,11.81,1.000,1.009,model
+1,"LazyLR, 180 MHz bitstream",231.5,179.998,co-sim (DDR bound 100.7),81.267,2.963,84.230,0.035,11.87,1.005,1.014,model
+1,"LazyLR, 166.7 MHz fallback",231.5,166.665,co-sim (DDR bound 100.7),81.267,3.200,84.467,0.038,11.84,1.002,1.011,model
+8,eager BF16,358.0,199.998,DDR bound (co-sim 317.9),81.267,32.994,114.260,0.289,70.02,0.949,1.000,model
+8,eager INT12,294.3,199.998,co-sim (DDR bound 283.3),81.267,27.123,108.390,0.250,73.81,1.000,1.054,model
+8,"LazyLR, 180 MHz bitstream",231.5,179.998,co-sim (DDR bound 100.7),81.267,23.706,104.973,0.226,76.21,1.033,1.088,model
+8,"LazyLR, 166.7 MHz fallback",231.5,166.665,co-sim (DDR bound 100.7),81.267,25.602,106.869,0.240,74.86,1.014,1.069,model
+32,eager BF16,358.0,199.998,DDR bound (co-sim 317.9),81.267,131.974,213.241,0.619,150.06,0.890,1.000,model
+32,eager INT12,294.3,199.998,co-sim (DDR bound 283.3),81.267,108.492,189.759,0.572,168.64,1.000,1.124,model
+32,"LazyLR, 180 MHz bitstream",231.5,179.998,co-sim (DDR bound 100.7),81.267,94.823,176.090,0.538,181.72,1.078,1.211,model
+32,"LazyLR, 166.7 MHz fallback",231.5,166.665,co-sim (DDR bound 100.7),81.267,102.409,183.676,0.558,174.22,1.033,1.161,model
+64,eager BF16,358.0,199.998,DDR bound (co-sim 317.9),81.267,263.949,345.216,0.765,185.39,0.864,1.000,model
+64,eager INT12,294.3,199.998,co-sim (DDR bound 283.3),81.267,216.984,298.250,0.728,214.58,1.000,1.157,model
+64,"LazyLR, 180 MHz bitstream",231.5,179.998,co-sim (DDR bound 100.7),81.267,189.647,270.914,0.700,236.24,1.101,1.274,model
+64,"LazyLR, 166.7 MHz fallback",231.5,166.665,co-sim (DDR bound 100.7),81.267,204.818,286.085,0.716,223.71,1.043,1.207,model
